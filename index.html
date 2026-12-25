@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Library Management System – JS Array Methods</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Book Library Management System</h1>
+  
+    </header>
+
+    <section class="controls">
+      <!-- Search using find() -->
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search by ID (e.g. B03) or Title (e.g. Dune)..." />
+        <button id="findBtn" class="btn btn-primary">Find Book (find)</button>
+      </div>
+
+      <!-- Filter using filter() -->
+      <div class="filter-group">
+        <button class="btn filter-btn active" data-filter="all">Show All (forEach)</button>
+        <button class="btn filter-btn" data-filter="Fiction">Fiction</button>
+        <button class="btn filter-btn" data-filter="Sci-Fi">Sci-Fi</button>
+        <button class="btn filter-btn" data-filter="Non-Fiction">Non-Fiction</button>
+        <button class="btn filter-btn" data-filter="Self-Help">Self-Help</button>
+        <button class="btn filter-btn" data-filter="available">Available Only</button>
+        <button class="btn filter-btn" data-filter="top-rated">Top Rated (4.5+)</button>
+      </div>
+    </section>
+
+    <!-- Live Status Bar -->
+    <section id="statusBar" class="status-bar">
+      <strong>Active Method:</strong> <span id="methodName">forEach()</span> —
+      <span id="methodDesc">Displaying all 12 books in the library.</span>
+      <pre id="codeSnippet">books.forEach(book =&gt; renderCard(book));</pre>
+    </section>
+
+    <!-- Find Result Area -->
+    <section id="findResult" class="find-result hidden"></section>
+
+    <!-- Books Grid -->
+    <main id="bookGrid" class="book-grid"></main>
+
+    <footer>
+      <p>JS Array Methods Assignment • Total Records: 12 Books</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
